@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <title>Estructura html</title>
+  </head>
+  <body>
+<table style="width: 100%; border: 8px solid rgb(231, 6, 6);">
+  <!-- Fila con altura personalizada -->
+  <tr style="height: 50px;">
+    <!-- Celda con ancho del 70% -->
+    <th style="width: 17%; background-color: #4eaeee;"><img src="NumerosClaros.jpg" width= "350" height= "170"></th>
+    <!-- Celda con ancho del 30% -->
+    <th style="width: 78%; background-color: #4eaeee;"><h2 style="
+      font-family: 'Arial Black', sans-serif;
+      font-size: 45px;
+      color: #fff;
+      -webkit-text-stroke: 2px #000;
+      text-shadow: 4px 4px 0px #ffcc00;
+      transform: rotate(-2deg);
+      display: inline-block;">
+      Temas de primaria
+    </h2></th>
+  </tr>
+  <tr>
+    <td colspan="2" style="height: 800px ; background-color: #4eaeee">
+      <script>
+
+        function prepEnlaces()
+        
+         {
+        
+            let ind;
+        
+            let lista = document.getElementsByTagName('a');
+        
+            for(ind=0; ind < lista.length; ind++){
+        
+                document.links[ind].onmousedown = preguntar;
+        
+           }
+        
+        }
+        
+         function preguntar()
+        
+         {
+        
+            let nv, obj;
+        
+           obj = event.target;
+        
+        
+            else{
+        
+                window.location = obj.href;
+        
+           }
+        
+        }
+        
+        </script>
+        
+        
+        
+                    <body onload="prepEnlaces()">
+        
+                      <h2 style="
+                      font-family: 'Arial Black', sans-serif;
+                      font-size: 45px;
+                      color: #fff;
+                      -webkit-text-stroke: 2px #000;
+                      text-shadow: 4px 4px 0px #2419bd;
+                      transform: rotate(-2deg);
+                      display: inline-block;">
+                      Escoja su tema
+                    </h2>
+        
+        <p><a href="numeros5.html"><h2 style="
+          font-family: 'Arial Black', sans-serif;
+          font-size: 45px;
+          color: #fff;
+          -webkit-text-stroke: 2px #000;
+          text-shadow: 4px 4px 0px #ffcc00;
+          transform: rotate(-2deg);
+          display: inline-block;">
+          Numeros de mas de 6 cifras
+        </h2></a></p>
+        
+        <p><a href="longitud y area del circulo.html"><h2 style="
+          font-family: 'Arial Black', sans-serif;
+          font-size: 45px;
+          color: #fff;
+          -webkit-text-stroke: 2px #000;
+          text-shadow: 4px 4px 0px #ffcc00;
+          transform: rotate(-2deg);
+          display: inline-block;">
+          Longitud y area del circulo
+        </h2></a></p>
+        
+        <p><a href="regla de tres.html"><h2 style="
+          font-family: 'Arial Black', sans-serif;
+          font-size: 45px;
+          color: #fff;
+          -webkit-text-stroke: 2px #000;
+          text-shadow: 4px 4px 0px #ffcc00;
+          transform: rotate(-2deg);
+          display: inline-block;">
+          Regla de tres
+        </h2></a></p>
+        
+        <p><a href="media, mediana y moda.html"><h2 style="
+          font-family: 'Arial Black', sans-serif;
+          font-size: 45px;
+          color: #fff;
+          -webkit-text-stroke: 2px #000;
+          text-shadow: 4px 4px 0px #ffcc00;
+          transform: rotate(-2deg);
+          display: inline-block;">
+          Media, mediana y moda
+        </h2></a></p>
+
+        </body>
+        
+        
+        
+</table>
+<p>Hora actual: <span id="reloj">00:00:00</span></p>
+
+<script>
+function actualizarReloj() {
+const ahora = new Date();
+const horaStr = ahora.toLocaleTimeString();
+document.getElementById('reloj').textContent = horaStr;
+}
+
+setInterval(actualizarReloj, 1000);
+actualizarReloj(); // Llamada inicial para que no espere 1 segundo
+</script>
+</body>
+</html>
+
+

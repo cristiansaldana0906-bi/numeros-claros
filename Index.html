@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <title>Estructura html</title>
+  </head>
+  <body>
+<table style="width: 100%; border: 8px solid rgb(231, 6, 6);">
+  <!-- Fila con altura personalizada -->
+  <tr style="height: 50px;">
+    <!-- Celda con ancho del 70% -->
+    <th style="width: 17%; background-color: #4eaeee;"><img src="NumerosClaros.jpg" width= "350" height= "170"></th>
+    <!-- Celda con ancho del 30% -->
+    <th style="width: 78%; background-color: #4eaeee;"><h2 style="
+      font-family: 'Arial Black', sans-serif;
+      font-size: 45px;
+      color: #fff;
+      -webkit-text-stroke: 2px #000;
+      text-shadow: 4px 4px 0px #ffcc00;
+      transform: rotate(-2deg);
+      display: inline-block;">
+      Numeros Claros
+    </h2></th>
+  </tr>
+  <tr>
+    <td colspan="2" style="height: 800px ; background-color: #4eaeee">
+      <script>
+
+        function prepEnlaces()
+        
+         {
+        
+            let ind;
+        
+            let lista = document.getElementsByTagName('a');
+        
+            for(ind=0; ind < lista.length; ind++){
+        
+                document.links[ind].onmousedown = preguntar;
+        
+           }
+        
+        }
+        
+         function preguntar()
+        
+         {
+        
+            let nv, obj;
+        
+           obj = event.target;
+        
+            
+        
+            else{
+        
+                window.location = obj.href;
+        
+           }
+        
+        }
+        
+        </script>
+        
+        
+        
+                    <body onload="prepEnlaces()">
+        
+                      <center><h2 style="
+                      font-family: 'Arial Black', sans-serif;
+                      font-size: 45px;
+                      color: #fff;
+                      -webkit-text-stroke: 2px #000;
+                      text-shadow: 4px 4px 0px #2419bd;
+                      transform: rotate(-2deg);
+                      display: inline-block;">
+                      Escoja su nivel
+                    </h2></center>
+        
+        <center><p><a href="Primaria.html"><h2 style="
+          font-family: 'Arial Black', sans-serif;
+          font-size: 45px;
+          color: #fff;
+          -webkit-text-stroke: 2px #000;
+          text-shadow: 4px 4px 0px #ffcc00;
+          transform: rotate(-2deg);
+          display: inline-block;">
+          Primaria
+        </h2></a></p></center>
+        
+        <center><p><a href="Secundaria.html"><h2 style="
+          font-family: 'Arial Black', sans-serif;
+          font-size: 45px;
+          color: #fff;
+          -webkit-text-stroke: 2px #000;
+          text-shadow: 4px 4px 0px #ffcc00;
+          transform: rotate(-2deg);
+          display: inline-block;">
+          Secundaria
+        </h2></a></p></center>
+        
+        <center><p><a href="Preparatoria.html"><h2 style="
+          font-family: 'Arial Black', sans-serif;
+          font-size: 45px;
+          color: #fff;
+          -webkit-text-stroke: 2px #000;
+          text-shadow: 4px 4px 0px #ffcc00;
+          transform: rotate(-2deg);
+          display: inline-block;">
+          Preparatoria
+        </h2></a></p></center>
+        
+        
+        
+        </body>
+        
+        
+        
+</table>
+<p>Hora actual: <span id="reloj">00:00:00</span></p>
+
+<script>
+function actualizarReloj() {
+const ahora = new Date();
+const horaStr = ahora.toLocaleTimeString();
+document.getElementById('reloj').textContent = horaStr;
+}
+
+setInterval(actualizarReloj, 1000);
+actualizarReloj(); 
+</script>
+</body>
+<footer style="background-color: #f8fafc; color: #334155; padding: 40px 20px 20px; font-family: system-ui, -apple-system, sans-serif; border-top: 1px solid #e2e8f0;">
+  <div style="max-width: 960px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 30px;">
+    
+    <div style="flex: 1.5; min-width: 240px;">
+      <h3 style="margin: 0 0 10px 0; color: #0f172a; font-size: 18px;">Números Claros</h3>
+      <p style="color: #64748b; font-size: 14px; line-height: 1.6; margin: 0;">
+        Un espacio pensado para que entiendas las matemáticas de verdad, sin enredos y justo al nivel que necesitas en la escuela.
+      </p>
+    </div>
+
+    <div style="flex: 1; min-width: 160px;">
+      <h4 style="margin: 0 0 12px 0; color: #0f172a; font-size: 15px;">Elige tu grado</h4>
+      <ul style="list-style: none; padding: 0; margin: 0; font-size: 14px; line-height: 2.2;">
+        <li><a href="#primaria" style="color: #475569; text-decoration: none;">Primaria</a></li>
+        <li><a href="#secundaria" style="color: #475569; text-decoration: none;">Secundaria</a></li>
+        <li><a href="#preparatoria" style="color: #475569; text-decoration: none;">Preparatoria</a></li>
+        <li><a href="#ejercicios" style="color: #475569; text-decoration: none;">Ejercicios prácticos</a></li>
+      </ul>
+    </div>
+
+    <div style="flex: 1; min-width: 200px;">
+      <h4 style="margin: 0 0 12px 0; color: #0f172a; font-size: 15px;">¿Te atoraste con un tema?</h4>
+      <p style="color: #64748b; font-size: 14px; margin: 0 0 8px 0;">
+        Escríbenos a <a href="mailto:cristiansaldana0906@gmail.com" style="color: #2563eb; text-decoration: none;">cristiansaldana0906@gmail.com</a>
+      </p>
+      <p style="color: #64748b; font-size: 14px; margin: 0;">
+        Subimos explicaciones cortas en 
+        <a href="https://youtube.com" style="color: #2563eb; text-decoration: none;">YouTube</a> y 
+        <a href="https://tiktok.com" style="color: #2563eb; text-decoration: none;">TikTok</a>.
+      </p>
+    </div>
+
+  </div>
+
+  <div style="max-width: 960px; margin: 30px auto 0; padding-top: 20px; border-top: 1px solid #e2e8f0; display: flex; flex-wrap: wrap; justify-content: space-between; font-size: 13px; color: #94a3b8;">
+    <span>© 2026 Números Claros</span>
+    <span>Hecho para estudiantes</span>
+  </div>
+</footer>
+
+</html>
+
